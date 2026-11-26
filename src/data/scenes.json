@@ -1,0 +1,102 @@
+{
+  "title": "2029 में क्या होगा?",
+  "scenes": [
+    {
+      "id": "s01",
+      "scriptLine": "2029 में क्या होगा? चलिए जानते हैं।",
+      "visualPrompt": "Red-cap stickman stands on a plain background, curious expression, hands on head.",
+      "durationSec": 5,
+      "environment": "plain",
+      "theme": "light",
+      "keyframes": [
+        {"at": 0, "pose": "standing", "x": 960, "expression": "neutral"},
+        {"at": 0.6, "pose": "hands_on_head", "x": 960, "expression": "surprised"}
+      ],
+      "caption": "2029 में क्या होगा? चलिए जानते हैं।"
+    },
+    {
+      "id": "s02",
+      "scriptLine": "13 अप्रैल 2029 को अपोफिस नाम का एक बड़ा क्षुद्रग्रह पृथ्वी के बहुत पास से गुज़रेगा।",
+      "visualPrompt": "Red-cap stickman points toward a small blue Earth in dark space, excited expression.",
+      "durationSec": 6,
+      "environment": "planet",
+      "theme": "dark",
+      "keyframes": [
+        {"at": 0, "pose": "standing", "x": 500, "expression": "happy"},
+        {"at": 1, "pose": "pointing_right", "x": 500, "expression": "happy"}
+      ],
+      "props": [{"type": "globe", "x": 1300, "y": 700, "scale": 0.5}],
+      "caption": "13 अप्रैल 2029 को अपोफिस नाम का क्षुद्रग्रह पृथ्वी के पास से गुज़रेगा।"
+    },
+    {
+      "id": "s03",
+      "scriptLine": "NASA के मुताबिक इससे पृथ्वी से टक्कर का कोई खतरा नहीं है।",
+      "visualPrompt": "Red-cap stickman gives a relieved thumbs-up style gesture, happy expression, space background.",
+      "durationSec": 5,
+      "environment": "space",
+      "theme": "dark",
+      "keyframes": [
+        {"at": 0, "pose": "thinking", "x": 960, "expression": "thinking"},
+        {"at": 0.5, "pose": "arms_up", "x": 960, "expression": "happy"},
+        {"at": 1, "pose": "arms_up", "x": 960, "expression": "happy"}
+      ],
+      "caption": "NASA के मुताबिक इससे टक्कर का कोई खतरा नहीं है।"
+    },
+    {
+      "id": "s04",
+      "scriptLine": "32,000 किलोमीटर की दूरी से गुज़रते हुए यह कई देशों में नंगी आंखों से दिख सकता है।",
+      "visualPrompt": "Red-cap stickman looks up at a night sky full of stars, surprised expression.",
+      "durationSec": 6,
+      "environment": "space",
+      "theme": "dark",
+      "keyframes": [
+        {"at": 0, "pose": "standing", "x": 700, "expression": "neutral"},
+        {"at": 0.5, "pose": "pointing_left", "x": 700, "expression": "surprised"},
+        {"at": 1, "pose": "standing", "x": 700, "expression": "surprised"}
+      ],
+      "caption": "लगभग 32,000 किलोमीटर दूरी से, कई देशों में नंगी आंखों से दिख सकता है।"
+    },
+    {
+      "id": "s05",
+      "scriptLine": "NASA का OSIRIS-APEX मिशन जून 2029 में अपोफिस तक पहुँचेगा।",
+      "visualPrompt": "Red-cap stickman walks across a city street toward the right, determined expression.",
+      "durationSec": 5,
+      "environment": "city",
+      "theme": "light",
+      "keyframes": [
+        {"at": 0, "pose": "walk_a", "x": 300, "expression": "neutral"},
+        {"at": 0.5, "pose": "walk_b", "x": 900, "expression": "happy"},
+        {"at": 1, "pose": "walk_a", "x": 1500, "expression": "happy"}
+      ],
+      "caption": "NASA का OSIRIS-APEX मिशन जून 2029 में अपोफिस तक पहुँचेगा।"
+    },
+    {
+      "id": "s06",
+      "scriptLine": "अगले कुछ सालों में और क्या बदल सकता है? यह अनुमान है, तय नहीं।",
+      "visualPrompt": "Red-cap stickman thinks with a glowing bulb prop above, thinking expression, plain background.",
+      "durationSec": 5,
+      "environment": "plain",
+      "theme": "light",
+      "keyframes": [
+        {"at": 0, "pose": "thinking", "x": 960, "expression": "thinking"},
+        {"at": 1, "pose": "thinking", "x": 960, "expression": "thinking"}
+      ],
+      "props": [{"type": "bulb", "x": 1180, "y": 420, "scale": 0.7}],
+      "caption": "अगले कुछ सालों में और क्या बदल सकता है? यह अनुमान है, तय नहीं।"
+    },
+    {
+      "id": "s07",
+      "scriptLine": "भविष्य किसी एक दिन में नहीं बनता। हम आज जो चुनते हैं, वही तय करता है।",
+      "visualPrompt": "Red-cap stickman raises arms with a happy expression on a plain background.",
+      "durationSec": 5,
+      "environment": "plain",
+      "theme": "light",
+      "keyframes": [
+        {"at": 0, "pose": "standing", "x": 960, "expression": "neutral"},
+        {"at": 0.5, "pose": "arms_up", "x": 960, "expression": "happy"},
+        {"at": 1, "pose": "arms_up", "x": 960, "expression": "happy"}
+      ],
+      "caption": "भविष्य हम आज जो चुनते हैं, उससे बनता है।"
+    }
+  ]
+}
